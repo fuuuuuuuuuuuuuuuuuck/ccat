@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  body { margin: 0; padding: 10px 12px; font: 13px Verdana, Arial, sans-serif; background: #fff; white-space: nowrap; }
+  .update { background: #ffffe0; border: 1px solid #000; padding: 4px 6px; margin-bottom: 6px; }
+  .update[hidden] { display: none; }
+  .ok { color: #555; margin-bottom: 8px; }
+  button { font: 12px Verdana, Arial, sans-serif; cursor: pointer; }
+  #msg { margin-top: 6px; color: #b00; white-space: normal; max-width: 260px; }
+</style>
+</head>
+<body>
+  <div id="update" class="update" hidden></div>
+  <div id="ok" class="ok"></div>
+  <button id="save">Save to site</button>
+  <div id="msg"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
